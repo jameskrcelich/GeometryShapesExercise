@@ -6,10 +6,10 @@ class Program
 {
     static void Main(string[] args)
     {
-        getInput();
+        GetInput();
     }
 
-    public static void getInput()
+    public static void GetInput()
     {
         char?  answer = null;
         
@@ -30,7 +30,7 @@ class Program
                     double radius = Convert.ToDouble(Console.ReadLine());
 
                     // calculate circle area
-                    Console.WriteLine($"Circular area = {calcCircleArea(radius)}");
+                    Console.WriteLine($"Circular area = {CalcCircleArea(radius)}");
 
                     break;
                 
@@ -43,7 +43,7 @@ class Program
                     double h = Convert.ToDouble(Console.ReadLine());
 
                     // calculate triangle area
-                    Console.WriteLine($"Triangle area = {calcTriangleArea(b, h)}");
+                    Console.WriteLine($"Triangle area = {CalcTriangleArea(b, h)}");
                     break;
                 
                 case 'r':
@@ -55,7 +55,7 @@ class Program
                     double w = Convert.ToDouble(Console.ReadLine());
                     
                     // calculate rectangle area and print to screen
-                    Console.WriteLine($"Rectangle area = {calcRectangleArea(l,w)}");
+                    Console.WriteLine($"Rectangle area = {CalcRectangleArea(l,w)}");
                     break;
                 
                 case 's':
@@ -65,7 +65,7 @@ class Program
                     double side = Convert.ToDouble(Console.ReadLine());
                     
                     // calculate square area
-                    Console.WriteLine($"Square area = {calcSquareArea(side)}");
+                    Console.WriteLine($"Square area = {CalcSquareArea(side)}");
                     break;
                 
                 default:
@@ -75,22 +75,22 @@ class Program
 
     }
 
-    public static double calcCircleArea(double r)
+    public static double CalcCircleArea(double r)
     {
         return Math.PI * r * r;
     }
     
-    public static double calcTriangleArea(double b, double h)
+    public static double CalcTriangleArea(double b, double h)
     {
         return b / 2 * h;
     }
 
-    public static double calcRectangleArea(double length, double width)
+    public static double CalcRectangleArea(double length, double width)
     {
         return length * width;
     }
     
-    public static double calcSquareArea(double side) {
+    public static double CalcSquareArea(double side) {
         return side * side;
     }
 }
